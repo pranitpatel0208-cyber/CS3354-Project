@@ -169,4 +169,32 @@ public class RestaurantService {
 
         return true;
     }
+
+    public boolean addCustomizedItemToOrder(int orderId, MenuItem customizedItem, int quantity) {
+
+        // Check that the customized item exists.
+        if (customizedItem == null) {
+            return false;
+        }
+
+        // Check that the quantity is valid.
+        if (quantity <= 0) {
+            return false;
+        }
+
+        // Find the customer's order.
+        Order order = findOrderById(orderId);
+
+        if (order == null) {
+            return false;
+        }
+
+        // Create an independent copy of the customized item.
+        MenuItem itemCopy = customizedItem.copy();
+
+        // Add the customized item to the order.
+        OrderItem orderItem = new OrderItem(itemCopy, quantity);
+
+        return order.addItem(orderItem);
+    }
 }

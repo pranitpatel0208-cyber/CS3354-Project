@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"restaurant.console"},{"l":"restaurant.model"},{"l":"restaurant.service"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","url":"allpackages-index.html"},{"l":"restaurant.console"},{"l":"restaurant.gui"},{"l":"restaurant.model"},{"l":"restaurant.service"}]
